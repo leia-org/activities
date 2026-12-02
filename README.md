@@ -10,7 +10,7 @@
 
   #### [Instructions](ir/2627/README.md)
 
-**Experimenters**: Daniel Galvan, José Antonio Parejo, Pablo Fernández, Beatriz Bernanrdez, Amador Durán
+**Experimenters**: Daniel Galvan, José Antonio Parejo, Pablo Fernández, Beatriz Bernardez, Amador Durán
 
 **Subject**: Requirements Engineering
 
