@@ -47,8 +47,8 @@ Haz los **dos** ejercicios de **tu grupo**.
 
 Lees la transcripción, modelas y reflexionas sobre tu solución.
 
-- **IR2627-2.1 – Préstamos (biblioteca)** (español): [Ejercicio 2.1 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BNQ4BK887SAW4)
 - **IR2627-2.2 – Gimnasio** (inglés): [Ejercicio 2.2 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BONZCG76KZ31L)
+- **IR2627-2.1 – Préstamos (biblioteca)** (español): [Ejercicio 2.1 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BNQ4BK887SAW4)
 
 </details>
 
@@ -57,8 +57,8 @@ Lees la transcripción, modelas y reflexionas sobre tu solución.
 
 Entrevistas al cliente simulado, modelas y reflexionas sobre la entrevista y tu solución.
 
-- **IR2627-2.1 – Préstamos (biblioteca)** (español): [Ejercicio 2.1 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BD7S57AJGM1SD)
 - **IR2627-2.2 – Gimnasio** (inglés): [Ejercicio 2.2 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BI4QZ9PDY9X0W)
+- **IR2627-2.1 – Préstamos (biblioteca)** (español): [Ejercicio 2.1 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BD7S57AJGM1SD)
 
 </details>
 
