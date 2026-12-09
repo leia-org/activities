@@ -47,7 +47,7 @@ Haz los **dos** ejercicios de **tu grupo**.
 
 Lees la transcripción, modelas y reflexionas sobre tu solución.
 
-- **IR2627-2.2 – Gimnasio** (inglés): [Ejercicio 2.2 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BONZCG76KZ31L)
+- **IR2627-2.2 – Gimnasio** (español): [Ejercicio 2.2 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMXFV4M4IB0QBFA6G)
 - **IR2627-2.1 – Préstamos (biblioteca)** (español): [Ejercicio 2.1 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BNQ4BK887SAW4)
 
 </details>
