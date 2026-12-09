@@ -7,7 +7,7 @@
 
 **¿En qué grupo estoy?** Consulta tu grupo asignado (control o experimental) aquí:
 
-- [Listado de asignación de grupos](TODO-ENLACE-LISTADO)
+- [Listado de asignación de grupos](grupos.md)
 
 **Cómo funciona cada ejercicio** (todos tienen dos etapas):
 
@@ -127,7 +127,7 @@ Entrevistas al cliente simulado, entregas tu diagrama de clases y reflexionas so
 
 **Which group am I in?** Check your assigned group (control or experimental) here:
 
-- [Group assignment list](TODO-ENLACE-LISTADO)
+- [Group assignment list](grupos.md)
 
 **How each exercise works** (all of them have two stages):
 
