@@ -108,7 +108,7 @@ Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**.
 
 Entrevistas al cliente simulado, entregas tu diagrama de clases y reflexionas sobre la entrevista y la solución.
 
-- **IR2627-3.1 – Pizzería** (español): [Ejercicio 3.1](https://workbench.leia.ovh/?code=RMX3BMZRT4VZD3E1K)
+- **IR2627-3.1 – Pizzería**: el enlace se facilitará en clase el 18/12/2026.
 
 **Formulario obligatorio al finalizar:**
 
@@ -228,7 +228,7 @@ Up to 5 optional exercises. Only do the ones for **your group**.
 
 You interview the simulated client, submit your class diagram, and reflect on the interview and the solution.
 
-- **IR2627-3.1 – Pizzeria** (Spanish): [Exercise 3.1](https://workbench.leia.ovh/?code=RMX3BMZRT4VZD3E1K)
+- **IR2627-3.1 – Pizzeria**: the link will be given in class on 18/12/2026.
 
 **Mandatory form at the end:**
 
