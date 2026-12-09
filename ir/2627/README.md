@@ -18,7 +18,7 @@
 
 - Desde el editor **no se ve** la transcripción ni la entrevista, solo tus notas: toma notas mientras lees o entrevistas.
 - No se muestra la solución ni la nota al entregar.
-- Cada caso está en un idioma concreto (indicado junto a cada enlace).
+- Los enlaces de esta sección están en español, salvo donde se indica otro idioma.
 
 ---
 
@@ -57,7 +57,7 @@ Lees la transcripción, modelas y reflexionas sobre tu solución.
 
 Entrevistas al cliente simulado, modelas y reflexionas sobre la entrevista y tu solución.
 
-- **IR2627-2.2 – Gimnasio** (inglés): [Ejercicio 2.2 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BI4QZ9PDY9X0W)
+- **IR2627-2.2 – Gimnasio** (español): [Ejercicio 2.2 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BI4QZ9PDY9X0W)
 - **IR2627-2.1 – Préstamos (biblioteca)** (español): [Ejercicio 2.1 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BD7S57AJGM1SD)
 
 </details>
@@ -76,8 +76,8 @@ Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**.
 <summary><strong>Grupo A (Transcripción) – reflexión sobre la solución</strong></summary>
 
 - **H.1 – Clínica** (español): [Ejercicio H.1 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BPBZ8XBUQF9B2)
-- **H.2 – Erasmus** (inglés): [Ejercicio H.2 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BQ25CMFW33EC4)
-- **H.3 – Colección de videojuegos** (inglés): [Ejercicio H.3 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BQQ4FEHDEYQKK)
+- **H.2 – Erasmus** (español): [Ejercicio H.2 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMXGBUE04VE5PQV4G)
+- **H.3 – Colección de videojuegos** (español): [Ejercicio H.3 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMXGBUE69TEP2L5EG)
 - **H.4 – Vecinos** (español): [Ejercicio H.4 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BRG5JB7076V7F)
 - **H.5 – Fábrica de lápices** (español): [Ejercicio H.5 — Grupo A (Transcripción)](https://workbench.leia.ovh/?code=RMX3BS6AR7HC2K30U)
 
@@ -87,8 +87,8 @@ Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**.
 <summary><strong>Grupo B (Conversación) – entrevista interactiva + reflexión sobre la entrevista y la solución</strong></summary>
 
 - **H.1 – Clínica** (español): [Ejercicio H.1 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BJBZ8P100OZEO)
-- **H.2 – Erasmus** (inglés): [Ejercicio H.2 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BK289KXSPRL6B)
-- **H.3 – Colección de videojuegos** (inglés): [Ejercicio H.3 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BKQ5404DACUEV)
+- **H.2 – Erasmus** (español): [Ejercicio H.2 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMXGBUE399LAU5Q46)
+- **H.3 – Colección de videojuegos** (español): [Ejercicio H.3 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMXGBUE939H7027AZ)
 - **H.4 – Vecinos** (español): [Ejercicio H.4 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BLJCYT25P4FTV)
 - **H.5 – Fábrica de lápices** (español): [Ejercicio H.5 — Grupo B (Conversación)](https://workbench.leia.ovh/?code=RMX3BM9IMEX3L7QY9)
 
@@ -136,7 +136,7 @@ Entrevistas al cliente simulado, entregas tu diagrama de clases y reflexionas so
 
 - The editor **does not show** the transcript or the interview, only your notes: take notes while reading or interviewing.
 - The solution and the grade are not shown after submitting.
-- Each case is in a specific language (shown next to each link).
+- The links in this section are in English, except where another language is shown.
 
 ---
 
@@ -176,7 +176,7 @@ You read the transcript, model, and reflect on your solution.
 You interview the simulated client, model, and reflect on the interview and your solution.
 
 - **IR2627-2.1 – Library loans** (Spanish): [Exercise 2.1 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BD7S57AJGM1SD)
-- **IR2627-2.2 – Gym** (English): [Exercise 2.2 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BI4QZ9PDY9X0W)
+- **IR2627-2.2 – Gym** (Spanish): [Exercise 2.2 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BI4QZ9PDY9X0W)
 
 </details>
 
@@ -193,22 +193,22 @@ Up to 5 optional exercises. Only do the ones for **your group**.
 <details markdown="1">
 <summary><strong>Group A (Transcript) – reflection on the solution</strong></summary>
 
-- **H.1 – Clinic** (Spanish): [Exercise H.1 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMX3BPBZ8XBUQF9B2)
+- **H.1 – Clinic** (English): [Exercise H.1 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMXGBUDHIJ0WR97YP)
 - **H.2 – Erasmus** (English): [Exercise H.2 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMX3BQ25CMFW33EC4)
 - **H.3 – Video game collection** (English): [Exercise H.3 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMX3BQQ4FEHDEYQKK)
-- **H.4 – Neighbours** (Spanish): [Exercise H.4 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMX3BRG5JB7076V7F)
-- **H.5 – Pencil factory** (Spanish): [Exercise H.5 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMX3BS6AR7HC2K30U)
+- **H.4 – Neighbours** (English): [Exercise H.4 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMXGBUDO9V42R0OKX)
+- **H.5 – Pencil factory** (English): [Exercise H.5 — Group A (Transcript)](https://workbench.leia.ovh/?code=RMXGBUDTWLEKBXKQ6)
 
 </details>
 
 <details markdown="1">
 <summary><strong>Group B (Conversation) – interactive interview + reflection on the interview and the solution</strong></summary>
 
-- **H.1 – Clinic** (Spanish): [Exercise H.1 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BJBZ8P100OZEO)
+- **H.1 – Clinic** (English): [Exercise H.1 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMXGBUDKT0CW94LHE)
 - **H.2 – Erasmus** (English): [Exercise H.2 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BK289KXSPRL6B)
 - **H.3 – Video game collection** (English): [Exercise H.3 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BKQ5404DACUEV)
-- **H.4 – Neighbours** (Spanish): [Exercise H.4 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BLJCYT25P4FTV)
-- **H.5 – Pencil factory** (Spanish): [Exercise H.5 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMX3BM9IMEX3L7QY9)
+- **H.4 – Neighbours** (English): [Exercise H.4 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMXGBUDRBTPZJR1TL)
+- **H.5 – Pencil factory** (English): [Exercise H.5 — Group B (Conversation)](https://workbench.leia.ovh/?code=RMXGBUDXF8B93S336)
 
 </details>
 
