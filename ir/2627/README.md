@@ -66,11 +66,10 @@ Entrevistas al cliente simulado, modelas y reflexionas sobre la entrevista y tu 
 
 ---
 
-<!-- Ejercicios para casa ocultos temporalmente
 <details markdown="1">
-<summary><strong>Ejercicios para casa (voluntarios, del 02/12 al 18/12/2026)</strong></summary>
+<summary><strong>Ejercicios para casa (voluntarios, del 10/12 al 18/12/2026)</strong></summary>
 
-Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**.
+Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**. Cada ejercicio resuelto vale **0,1 puntos**.
 
 <details markdown="1">
 <summary><strong>Grupo A (Transcripción) – reflexión sobre la solución</strong></summary>
@@ -97,7 +96,6 @@ Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**.
 </details>
 
 ---
--->
 
 <details markdown="1">
 <summary><strong>Sesión 3 (18/12/2026) – En clase, todos los grupos</strong></summary>
@@ -184,11 +182,10 @@ You interview the simulated client, model, and reflect on the interview and your
 
 ---
 
-<!-- Homework oculto temporalmente / hidden for now
 <details markdown="1">
-<summary><strong>Homework (optional, from 02/12 to 18/12/2026)</strong></summary>
+<summary><strong>Homework (optional, from 10/12 to 18/12/2026)</strong></summary>
 
-Up to 5 optional exercises. Only do the ones for **your group**.
+Up to 5 optional exercises. Only do the ones for **your group**. Each solved exercise is worth **0.1 points**.
 
 <details markdown="1">
 <summary><strong>Group A (Transcript) – reflection on the solution</strong></summary>
@@ -215,7 +212,6 @@ Up to 5 optional exercises. Only do the ones for **your group**.
 </details>
 
 ---
--->
 
 <details markdown="1">
 <summary><strong>Session 3 (18/12/2026) – In class, all groups</strong></summary>
