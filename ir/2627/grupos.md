@@ -6,142 +6,142 @@ Busca tu **código de participante** (el que indicaste al registrarte) y haz los
 
 Find your **participant code** (the one you gave when registering) and do the session 2 exercises for your group.
 
-- EXPERIMENTAL: 65 participantes / participants
-- CONTROL: 65 participantes / participants
+- **Grupo A (Control)** – transcripción / transcript: 63 participantes / participants
+- **Grupo B (Experimental)** – entrevista interactiva / interactive interview: 67 participantes / participants
 
 Si no apareces en la lista, avisa al profesor. / If you are not on the list, tell the lecturer.
 
 | Código / Code | Grupo / Group |
 |---|---|
-| `anddiacam` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `BCY4806` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `BMG5412` | CONTROL (transcripción / transcript) |
-| `BNQ7030` | CONTROL (transcripción / transcript) |
-| `BSQ4000` | CONTROL (transcripción / transcript) |
-| `BTT1276` | CONTROL (transcripción / transcript) |
-| `CCG9120` | CONTROL (transcripción / transcript) |
-| `CCX0054` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `CGH1745` | CONTROL (transcripción / transcript) |
-| `CHJ1835` | CONTROL (transcripción / transcript) |
-| `CQY7110` | CONTROL (transcripción / transcript) |
-| `CVD5458` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `CWN1985` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `CYS5050` | CONTROL (transcripción / transcript) |
-| `DBP8358` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `dgn2683` | CONTROL (transcripción / transcript) |
-| `DGW2877` | CONTROL (transcripción / transcript) |
-| `DLW1381` | CONTROL (transcripción / transcript) |
-| `DNT7964` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `dxc3515` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `FCG9115` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `FFN4887` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `FGN6906` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `FHK1239` | CONTROL (transcripción / transcript) |
-| `FJB1776` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `FJV6087` | CONTROL (transcripción / transcript) |
-| `FMT6188` | CONTROL (transcripción / transcript) |
-| `GBV5434` | CONTROL (transcripción / transcript) |
-| `GDT5821` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GHW4771` | CONTROL (transcripción / transcript) |
-| `GLP3455` | CONTROL (transcripción / transcript) |
-| `GMM3909` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GNM4721` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GPT2705` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GQK8638` | CONTROL (transcripción / transcript) |
-| `grb1598` | CONTROL (transcripción / transcript) |
-| `GSB9416` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `guipadgon` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GVQ3141` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GWX4294` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `GXX1132` | CONTROL (transcripción / transcript) |
-| `HJT5164` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `HLB2772` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `HLB8412` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `HNM3368` | CONTROL (transcripción / transcript) |
-| `HNX0544` | CONTROL (transcripción / transcript) |
-| `HXM9723` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `JCN1074` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `JCN2857` | CONTROL (transcripción / transcript) |
-| `JQG0381` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `JTC9345` | CONTROL (transcripción / transcript) |
-| `JTQ3368` | CONTROL (transcripción / transcript) |
-| `KTJ5622` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `KWQ5473` | CONTROL (transcripción / transcript) |
-| `LCP3852` | CONTROL (transcripción / transcript) |
-| `LFK1277` | CONTROL (transcripción / transcript) |
-| `LLQ0030` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `LRF3913` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `LRH6979` | CONTROL (transcripción / transcript) |
-| `marguivil1` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `MCB6249` | CONTROL (transcripción / transcript) |
-| `MDY8027` | CONTROL (transcripción / transcript) |
-| `MHB3079` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `MJB3193` | CONTROL (transcripción / transcript) |
-| `mlk2840` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `MLX9655` | CONTROL (transcripción / transcript) |
-| `MMT1651` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `MMX9785` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `MRW1272` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `NBD5837` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `NJV4250` | CONTROL (transcripción / transcript) |
-| `NKB0567` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `NKK0015` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `NNK4463` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `NPX9114` | CONTROL (transcripción / transcript) |
-| `NQR4986` | CONTROL (transcripción / transcript) |
-| `NTY8373` | CONTROL (transcripción / transcript) |
-| `NXL1739` | CONTROL (transcripción / transcript) |
-| `PGX7683` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `PPN8730` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `PPP6646` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `PSQ5394` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `PTM1087` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `PVW6258` | CONTROL (transcripción / transcript) |
-| `PYT1160` | CONTROL (transcripción / transcript) |
-| `PYX8523` | CONTROL (transcripción / transcript) |
-| `QGJ8455` | CONTROL (transcripción / transcript) |
-| `QJM2443` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `QKF6858` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `rafcarmed` | CONTROL (transcripción / transcript) |
-| `RGR4615` | CONTROL (transcripción / transcript) |
-| `RNB4366` | CONTROL (transcripción / transcript) |
-| `RNS6983` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `rsk3552` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `RVQ3939` | CONTROL (transcripción / transcript) |
-| `RWW0320` | CONTROL (transcripción / transcript) |
-| `slq4668` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `SPR9676` | CONTROL (transcripción / transcript) |
-| `STT9318` | CONTROL (transcripción / transcript) |
-| `syd2192` | CONTROL (transcripción / transcript) |
-| `TDG1013` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `TKS5339` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `TQR4276` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `TVS0341` | CONTROL (transcripción / transcript) |
-| `TWW0446` | CONTROL (transcripción / transcript) |
-| `VPQ3177` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `VVF2245` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `VVM0744` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `VWM3715` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `VWV7887` | CONTROL (transcripción / transcript) |
-| `WGX2997` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `WHX2119` | CONTROL (transcripción / transcript) |
-| `WPW6576` | CONTROL (transcripción / transcript) |
-| `WQP8076` | CONTROL (transcripción / transcript) |
-| `WTL0758` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `xbk8846` | CONTROL (transcripción / transcript) |
-| `XBV2503` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `XDX0928` | CONTROL (transcripción / transcript) |
-| `XFY8580` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `xgg1873` | CONTROL (transcripción / transcript) |
-| `XJD9860` | CONTROL (transcripción / transcript) |
-| `XKR9857` | CONTROL (transcripción / transcript) |
-| `XPH5770` | CONTROL (transcripción / transcript) |
-| `XPQ2572` | CONTROL (transcripción / transcript) |
-| `XVR7731` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `YCH0693` | CONTROL (transcripción / transcript) |
-| `YCN0703` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `YRD6129` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `YXP0852` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
-| `YXX8330` | EXPERIMENTAL (entrevista interactiva / interactive interview) |
+| `anddiacam` | Grupo B (Experimental) |
+| `BCY4806` | Grupo A (Control) |
+| `BMG5412` | Grupo B (Experimental) |
+| `BNQ7030` | Grupo B (Experimental) |
+| `BSQ4000` | Grupo A (Control) |
+| `BTT1276` | Grupo A (Control) |
+| `CCG9120` | Grupo A (Control) |
+| `CCX0054` | Grupo A (Control) |
+| `CGH1745` | Grupo A (Control) |
+| `CHJ1835` | Grupo A (Control) |
+| `CQY7110` | Grupo B (Experimental) |
+| `CVD5458` | Grupo B (Experimental) |
+| `CWN1985` | Grupo B (Experimental) |
+| `CYS5050` | Grupo A (Control) |
+| `DBP8358` | Grupo A (Control) |
+| `dgn2683` | Grupo B (Experimental) |
+| `DGW2877` | Grupo B (Experimental) |
+| `DLW1381` | Grupo B (Experimental) |
+| `DNT7964` | Grupo A (Control) |
+| `dxc3515` | Grupo A (Control) |
+| `FCG9115` | Grupo B (Experimental) |
+| `FFN4887` | Grupo B (Experimental) |
+| `FGN6906` | Grupo B (Experimental) |
+| `FHK1239` | Grupo B (Experimental) |
+| `FJB1776` | Grupo B (Experimental) |
+| `FJV6087` | Grupo B (Experimental) |
+| `FMT6188` | Grupo B (Experimental) |
+| `GBV5434` | Grupo A (Control) |
+| `GDT5821` | Grupo A (Control) |
+| `GHW4771` | Grupo B (Experimental) |
+| `GLP3455` | Grupo B (Experimental) |
+| `GMM3909` | Grupo B (Experimental) |
+| `GNM4721` | Grupo B (Experimental) |
+| `GPT2705` | Grupo B (Experimental) |
+| `GQK8638` | Grupo A (Control) |
+| `grb1598` | Grupo B (Experimental) |
+| `GSB9416` | Grupo B (Experimental) |
+| `guipadgon` | Grupo A (Control) |
+| `GVQ3141` | Grupo B (Experimental) |
+| `GWX4294` | Grupo A (Control) |
+| `GXX1132` | Grupo A (Control) |
+| `HJT5164` | Grupo A (Control) |
+| `HLB2772` | Grupo A (Control) |
+| `HLB8412` | Grupo A (Control) |
+| `HNM3368` | Grupo B (Experimental) |
+| `HNX0544` | Grupo B (Experimental) |
+| `HXM9723` | Grupo B (Experimental) |
+| `JCN1074` | Grupo B (Experimental) |
+| `JCN2857` | Grupo B (Experimental) |
+| `JQG0381` | Grupo B (Experimental) |
+| `JTC9345` | Grupo A (Control) |
+| `JTQ3368` | Grupo A (Control) |
+| `KTJ5622` | Grupo A (Control) |
+| `KWQ5473` | Grupo B (Experimental) |
+| `LCP3852` | Grupo A (Control) |
+| `LFK1277` | Grupo B (Experimental) |
+| `LLQ0030` | Grupo A (Control) |
+| `LRF3913` | Grupo A (Control) |
+| `LRH6979` | Grupo B (Experimental) |
+| `marguivil1` | Grupo B (Experimental) |
+| `MCB6249` | Grupo A (Control) |
+| `MDY8027` | Grupo A (Control) |
+| `MHB3079` | Grupo A (Control) |
+| `MJB3193` | Grupo A (Control) |
+| `mlk2840` | Grupo B (Experimental) |
+| `MLX9655` | Grupo A (Control) |
+| `MMT1651` | Grupo B (Experimental) |
+| `MMX9785` | Grupo A (Control) |
+| `MRW1272` | Grupo A (Control) |
+| `NBD5837` | Grupo A (Control) |
+| `NJV4250` | Grupo A (Control) |
+| `NKB0567` | Grupo A (Control) |
+| `NKK0015` | Grupo B (Experimental) |
+| `NNK4463` | Grupo B (Experimental) |
+| `NPX9114` | Grupo A (Control) |
+| `NQR4986` | Grupo A (Control) |
+| `NTY8373` | Grupo A (Control) |
+| `NXL1739` | Grupo A (Control) |
+| `PGX7683` | Grupo A (Control) |
+| `PPN8730` | Grupo A (Control) |
+| `PPP6646` | Grupo B (Experimental) |
+| `PSQ5394` | Grupo B (Experimental) |
+| `PTM1087` | Grupo A (Control) |
+| `PVW6258` | Grupo B (Experimental) |
+| `PYT1160` | Grupo A (Control) |
+| `PYX8523` | Grupo A (Control) |
+| `QGJ8455` | Grupo A (Control) |
+| `QJM2443` | Grupo A (Control) |
+| `QKF6858` | Grupo B (Experimental) |
+| `rafcarmed` | Grupo A (Control) |
+| `RGR4615` | Grupo A (Control) |
+| `RNB4366` | Grupo B (Experimental) |
+| `RNS6983` | Grupo A (Control) |
+| `rsk3552` | Grupo B (Experimental) |
+| `RVQ3939` | Grupo B (Experimental) |
+| `RWW0320` | Grupo B (Experimental) |
+| `slq4668` | Grupo A (Control) |
+| `SPR9676` | Grupo B (Experimental) |
+| `STT9318` | Grupo B (Experimental) |
+| `syd2192` | Grupo B (Experimental) |
+| `TDG1013` | Grupo A (Control) |
+| `TKS5339` | Grupo B (Experimental) |
+| `TQR4276` | Grupo A (Control) |
+| `TVS0341` | Grupo B (Experimental) |
+| `TWW0446` | Grupo B (Experimental) |
+| `VPQ3177` | Grupo A (Control) |
+| `VVF2245` | Grupo B (Experimental) |
+| `VVM0744` | Grupo B (Experimental) |
+| `VWM3715` | Grupo B (Experimental) |
+| `VWV7887` | Grupo B (Experimental) |
+| `WGX2997` | Grupo A (Control) |
+| `WHX2119` | Grupo B (Experimental) |
+| `WPW6576` | Grupo A (Control) |
+| `WQP8076` | Grupo A (Control) |
+| `WTL0758` | Grupo B (Experimental) |
+| `xbk8846` | Grupo A (Control) |
+| `XBV2503` | Grupo B (Experimental) |
+| `XDX0928` | Grupo A (Control) |
+| `XFY8580` | Grupo A (Control) |
+| `xgg1873` | Grupo A (Control) |
+| `XJD9860` | Grupo B (Experimental) |
+| `XKR9857` | Grupo B (Experimental) |
+| `XPH5770` | Grupo B (Experimental) |
+| `XPQ2572` | Grupo B (Experimental) |
+| `XVR7731` | Grupo B (Experimental) |
+| `YCH0693` | Grupo B (Experimental) |
+| `YCN0703` | Grupo B (Experimental) |
+| `YRD6129` | Grupo B (Experimental) |
+| `YXP0852` | Grupo A (Control) |
+| `YXX8330` | Grupo A (Control) |
 
-<sub>Asignación aleatoria equilibrada, semilla 20261209, generada el 2026-12-09.</sub>
+<sub>Actualizado el 2026-12-09.</sub>
