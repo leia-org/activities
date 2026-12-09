@@ -12,12 +12,10 @@
 **Cómo funciona cada ejercicio** (todos tienen dos etapas):
 
 1. **Etapa 1 – Modelado.** Lees la transcripción de una entrevista (Grupo A – Transcripción) o entrevistas tú mismo al cliente simulado por IA (Grupo B – Conversación) y entregas tu diagrama de clases en Mermaid.
-2. **Etapa 2 – Reflexión.** Conversas con una LEIA reflexiva sobre tu trabajo. La conversación termina cuando la LEIA considera que tiene suficiente información; hasta entonces el botón de terminar está bloqueado.
+2. **Etapa 2 – Reflexión.** Conversas con una LEIA reflexiva sobre tu trabajo.
 
 ⚠️ **Avisos importantes:**
 
-- Cada etapa tiene un **límite de 30 minutos**, con su propio contador, que empieza al entrar en ella.
-- Si en la etapa 1 se acaba el tiempo mientras sigues en el chat o leyendo la transcripción, la etapa termina **sin diagrama**. **Pasa al editor con tiempo.**
 - Desde el editor **no se ve** la transcripción ni la entrevista, solo tus notas: toma notas mientras lees o entrevistas.
 - No se muestra la solución ni la nota al entregar.
 - Cada caso está en un idioma concreto (indicado junto a cada enlace).
@@ -132,12 +130,10 @@ Entrevistas al cliente simulado, entregas tu diagrama de clases y reflexionas so
 **How each exercise works** (all of them have two stages):
 
 1. **Stage 1 – Modelling.** You read the transcript of an interview (Group A – Transcript) or you interview the AI-simulated client yourself (Group B – Conversation), and you submit your class diagram in Mermaid.
-2. **Stage 2 – Reflection.** You talk with a reflective LEIA about your work. The conversation ends when the LEIA considers it has enough information; until then the finish button is locked.
+2. **Stage 2 – Reflection.** You talk with a reflective LEIA about your work.
 
 ⚠️ **Important notes:**
 
-- Each stage has a **30-minute limit**, with its own timer, which starts when you enter it.
-- If time runs out in stage 1 while you are still in the chat or reading the transcript, the stage ends **without a diagram**. **Move to the editor in time.**
 - The editor **does not show** the transcript or the interview, only your notes: take notes while reading or interviewing.
 - The solution and the grade are not shown after submitting.
 - Each case is in a specific language (shown next to each link).
