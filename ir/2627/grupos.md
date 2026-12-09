@@ -6,8 +6,8 @@ Busca tu **código de participante** (el que indicaste al registrarte) y haz los
 
 Find your **participant code** (the one you gave when registering) and do the session 2 exercises for your group.
 
-- **Grupo A (Control)** – transcripción / transcript: 63 participantes / participants
-- **Grupo B (Experimental)** – entrevista interactiva / interactive interview: 67 participantes / participants
+- **Grupo A (Control)** – transcripción / transcript: 65 participantes / participants
+- **Grupo B (Experimental)** – entrevista interactiva / interactive interview: 65 participantes / participants
 
 Si no apareces en la lista, avisa al profesor. / If you are not on the list, tell the lecturer.
 
@@ -48,7 +48,7 @@ Si no apareces en la lista, avisa al profesor. / If you are not on the list, tel
 | `GNM4721` | Grupo B (Experimental) |
 | `GPT2705` | Grupo B (Experimental) |
 | `GQK8638` | Grupo A (Control) |
-| `grb1598` | Grupo B (Experimental) |
+| `grb1598` | Grupo A (Control) |
 | `GSB9416` | Grupo B (Experimental) |
 | `guipadgon` | Grupo A (Control) |
 | `GVQ3141` | Grupo B (Experimental) |
@@ -136,7 +136,7 @@ Si no apareces en la lista, avisa al profesor. / If you are not on the list, tel
 | `XJD9860` | Grupo B (Experimental) |
 | `XKR9857` | Grupo B (Experimental) |
 | `XPH5770` | Grupo B (Experimental) |
-| `XPQ2572` | Grupo B (Experimental) |
+| `XPQ2572` | Grupo A (Control) |
 | `XVR7731` | Grupo B (Experimental) |
 | `YCH0693` | Grupo B (Experimental) |
 | `YCN0703` | Grupo B (Experimental) |
