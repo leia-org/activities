@@ -108,7 +108,7 @@ Entrevistas al cliente simulado, entregas tu diagrama de clases y reflexionas so
 
 **Formulario obligatorio al finalizar:**
 
-- [Formulario en español](https://docs.google.com/forms/d/e/1FAIpQLSdgBFKWnWEhsqXtEiO_FkyAJcs4fY53DDJ1sN8gf9spWMotVw/viewform)
+- [Formulario en español](https://docs.google.com/forms/d/e/1FAIpQLSfakNKRbSZU6TuWQv4bumwN1te9epGI5gfAxkv_n2o2GCY3OQ/viewform)
 
 </details>
 
@@ -224,7 +224,7 @@ You interview the simulated client, submit your class diagram, and reflect on th
 
 **Mandatory form at the end:**
 
-- [Form in English](https://docs.google.com/forms/d/e/1FAIpQLSctbX3OLT0_IhU0lJp-18-0J53b0-n0FZ0rn3oMNkgKIgpqdA/viewform)
+- [Form in English](https://docs.google.com/forms/d/e/1FAIpQLSdju-h98CzwDzGLHojNP9FZy3G-dlLlcNHhyeWqmlSqXrOeUQ/viewform)
 
 </details>
 
