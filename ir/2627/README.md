@@ -104,11 +104,15 @@ Hasta 5 ejercicios voluntarios. Haz solo los de **tu grupo**. Fecha límite: el 
 
 Entrevistas al cliente simulado, entregas tu diagrama de clases y reflexionas sobre la entrevista y la solución.
 
-- **IR2627-3.1 – Pizzería**: el enlace se facilitará en clase el 18/12/2026.
+- **IR2627-3.1 – Pizzería** (español): [Ejercicio 3.1](https://workbench.leia.ovh/?code=RMX3BMZRT4VZD3E1K)
 
-**Formulario obligatorio al finalizar:**
+**Cuestionario final obligatorio** (al terminar las dos etapas del ejercicio 3.1; no afecta a la nota):
 
 - [Formulario en español](https://docs.google.com/forms/d/e/1FAIpQLSfakNKRbSZU6TuWQv4bumwN1te9epGI5gfAxkv_n2o2GCY3OQ/viewform)
+
+**Test de modelado UML** (después de enviar el cuestionario final):
+
+- [Test en español](https://docs.google.com/forms/d/12at17kaThFd2nRnwA4pO5bxffnP-S10-5SCzPQ-aSb0/viewform)
 
 </details>
 
@@ -220,11 +224,15 @@ Up to 5 optional exercises. Only do the ones for **your group**. Deadline: 18/12
 
 You interview the simulated client, submit your class diagram, and reflect on the interview and the solution.
 
-- **IR2627-3.1 – Pizzeria**: the link will be given in class on 18/12/2026.
+- **IR2627-3.1 – Pizzeria** (English): [Exercise 3.1](https://workbench.leia.ovh/?code=RMX9A3KW0S5O852KR)
 
-**Mandatory form at the end:**
+**Mandatory final questionnaire** (after both stages of exercise 3.1; it does not affect your grade):
 
 - [Form in English](https://docs.google.com/forms/d/e/1FAIpQLSdju-h98CzwDzGLHojNP9FZy3G-dlLlcNHhyeWqmlSqXrOeUQ/viewform)
+
+**UML modelling test** (after submitting the final questionnaire):
+
+- [Test in English](https://docs.google.com/forms/d/e/1FAIpQLSe5rS36RpDDqUXGdiDjqIvjGERZUK0u4o4fCDL_r8dci6pn-A/viewform)
 
 </details>
 
